@@ -123,13 +123,11 @@ source_metadata = {
     "source_etag": "abc123",
     "retrieved_at": "2025-10-23T10:30:00Z",
     "retriever": "my-retriever-v1.0",
-    "license": "MIT"
+    "license": "MIT",
 }
 
 generate_metadata(
-    source_file=Path("/sources/doc.html"),
-    content_path=Path("content/doc.json"),
-    source_metadata=source_metadata
+    source_file=Path("/sources/doc.html"), content_path=Path("content/doc.json"), source_metadata=source_metadata
 )
 ```
 

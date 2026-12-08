@@ -7,7 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.5] - 2026-12-08
+
 ### Changed
+- Refresh direct runtime, optional, development, build, and CI dependencies to current supported versions. Raise declared minimum versions so fresh installs do not resolve to the previously vulnerable dependency floors.
 - `POSTGRES_USER` and `POSTGRES_PASSWORD` are now required; the compose file and database config no longer provide hardcoded default credentials
 - Removed compose file parsing from database config resolution; credentials must come from environment variables, `DATABASE_URL`, or CLI arguments
 - Bump runtime dependencies: docling 2.113.0, pgvector 0.5.0, structlog 26.1.0, tqdm 4.68.4, xxhash 3.8.1, ibm-watsonx-ai 1.5.14
@@ -20,7 +23,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Converted database layer from async psycopg (`AsyncConnection`) to sync psycopg (`Connection`), eliminating nested event loop issues with single-threaded batch processing
 - Removed `pytest-asyncio` and `greenlet` dev dependencies
 - Bumped `ibm-watsonx-ai` minimum version to `1.5.12`
-- Constrained Renovate to keep `typer` at `<0.22.0` while `docling-slim` pins it; prevents recurring broken update PRs (#33)
+- Constrained Renovate to keep `typer` within the currently supported `>=0.27.3,<0.28.0` Docling range; prevents recurring incompatible update PRs (#33)
 
 ### Added
 - GitHub Actions CI workflow (lint + PostgreSQL-backed test suite)
