@@ -213,7 +213,7 @@ from docs2db.ingest import ingest_file, ingest_from_content
 ingest_file(
     source_file=Path("document.pdf"),
     content_path=Path("docs2db_content/my_docs/document"),
-    source_metadata={"source": "my_system", "retrieved_at": "2024-01-01"}  # optional
+    source_metadata={"source": "my_system", "retrieved_at": "2024-01-01"},  # optional
 )
 
 # Ingest content from memory (HTML, markdown, etc.)
@@ -222,7 +222,7 @@ ingest_from_content(
     content_path=Path("docs2db_content/my_docs/page"),
     stream_name="page.html",
     source_metadata={"url": "https://example.com"},  # optional
-    content_encoding="utf-8"  # optional, defaults to "utf-8"
+    content_encoding="utf-8",  # optional, defaults to "utf-8"
 )
 ```
 
