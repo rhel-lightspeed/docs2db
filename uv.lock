@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = "==3.12.*"
 resolution-markers = [
     "sys_platform != 'darwin'",
@@ -520,7 +520,7 @@ dev = [
     { name = "pytest-httpx", specifier = ">=0.36.2" },
     { name = "pytest-randomly", specifier = ">=5.1.0" },
     { name = "pytest-sugar", specifier = ">=1.1.1" },
-    { name = "python-gitlab", specifier = ">=8.4.0" },
+    { name = "python-gitlab", specifier = ">=8.6.0" },
     { name = "ruff", specifier = ">=0.17.6" },
     { name = "tox", specifier = ">=4.67.21" },
     { name = "types-cachetools", specifier = ">=7.0.0.20260713" },
