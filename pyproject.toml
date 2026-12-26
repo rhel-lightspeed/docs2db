@@ -30,25 +30,25 @@ classifiers = [
 ]
 dependencies = [
     "cachetools>=8.0.5",
-    "docling>=2.157.0",
-    "httpx>=0.28.1,<0.29.0",
+    "docling>=2.159.1",
+    "httpx>=0.29.0,<0.29.1",
     "pgvector>=0.5.1",
     "psycopg[binary]>=3.3.10",
     "psycopg-pool>=3.3.4",
     "pydantic-settings>=2.16.4",
-    "pyyaml>=6.0.4",
+    "pyyaml>=6.0.5",
     "rich>=15.0.0",
     "structlog>=26.1.0",
     "torch>=2.15.0",
     "torchvision>=0.29.2",
-    "tqdm>=4.70.1",
+    "tqdm>=4.70.2",
     "typer>=0.27.3,<0.28.0",
     "xxhash>=4.1.0",
 ]
 
 [project.optional-dependencies]
 watsonx = [
-    "ibm-watsonx-ai>=1.9.1",
+    "ibm-watsonx-ai>=1.9.2",
 ]
 
 [project.scripts]
@@ -62,7 +62,7 @@ Issues = "https://github.com/rhel-lightspeed/docs2db/issues"
 Changelog = "https://github.com/rhel-lightspeed/docs2db/blob/main/CHANGELOG.md"
 
 [build-system]
-requires = ["uv_build>=0.11.28,<0.11.29"]
+requires = ["uv_build>=0.14.0,<0.14.1"]
 build-backend = "uv_build"
 
 [tool.uv.sources]
@@ -76,7 +76,7 @@ explicit = true
 
 [dependency-groups]
 dev = [
-    "datamodel-code-generator>=0.110.0",
+    "datamodel-code-generator>=0.114.0",
     "ipython>=9.19.1",
     "pre-commit>=4.7.0",
     "pyright>=1.1.414",
@@ -85,11 +85,11 @@ dev = [
     "pytest-httpx>=0.36.2",
     "pytest-randomly>=5.1.0",
     "pytest-sugar>=1.1.1",
-    "python-gitlab>=8.4.0",
-    "ruff>=0.17.6",
-    "tox>=4.67.21",
+    "python-gitlab>=9.0.1",
+    "ruff>=0.17.8",
+    "tox>=4.71.1",
     "types-cachetools>=7.0.0.20260713",
-    "types-tqdm>=4.70.0.20261204",
+    "types-tqdm>=4.70.0.20261217",
 ]
 
 [tool.pytest.ini_options]
